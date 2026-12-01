@@ -1,9 +1,8 @@
 // ==UserScript==
 // @name         企联网 - 成本价自动填入批量改价
-// @namespace    https://workbuddy.local/nxin-auto-price
+// @author        LydaWong
 // @version      1.11
 // @description  严格按商品代号精确匹配成本价；成本表按 colspan 展开后的真实列号提取期末单位成本；执行前确认日期区间；逐行填价并保存，支持暂停/停止；保存失败自动重试；动态定位弹窗列；可查看已抓取成本价；完成后列出未写入价格的商品代号
-// @author       WorkBuddy
 // @match        https://qlw.nxin.com/*
 // @match        https://pmqlw.nxin.com/*
 // @grant        GM_setValue
